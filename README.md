@@ -4,6 +4,12 @@ A Python and Streamlit application for reviewing daily market-style data: valida
 
 The calculations live in the `financial_analytics` package. The Streamlit page in `app/app.py` displays those results. The built-in sample is fictional. The application describes the loaded sample. It does not provide investment advice.
 
+## Live Demo
+
+Explore the dashboard using the built-in fictional sample data.
+
+**[Open the live dashboard](https://financial-analytics-dashboard-kjgbxkxrf44q459dk8bukq.streamlit.app)**
+
 ## Project overview
 
 Load a daily price file, or use the built-in sample, and the page reports:
