@@ -56,7 +56,7 @@ Versions are pinned in `pyproject.toml`.
 
 These views are the built-in fictional sample.
 
-1. **Data upload and market overview**
+1. **Market data overview and preview**
 
    ![Market data overview and financial data preview](screenshots_to_add/Screenshot%202026-12-04%20183918.png)
 
@@ -68,11 +68,11 @@ These views are the built-in fictional sample.
 
    ![Asset performance comparison](screenshots_to_add/Screenshot%202026-12-04%20184401.png)
 
-4. **Price, cumulative, drawdown, and correlation charts**
+4. **Financial price chart**
 
    ![Closing price chart](screenshots_to_add/Screenshot%202026-12-04%20184437.png)
 
-5. **Portfolio weights, performance, and risk charts**
+5. **Portfolio allocation and performance**
 
    ![Portfolio weights and performance](screenshots_to_add/Screenshot%202026-12-04%20184517.png)
 
