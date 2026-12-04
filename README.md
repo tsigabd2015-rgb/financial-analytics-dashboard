@@ -54,14 +54,31 @@ Versions are pinned in `pyproject.toml`.
 
 ## Application screenshots
 
-Screenshots are not in the repository yet. The placeholders below mark the views to capture.
+These views are the built-in fictional sample.
 
-1. **Data upload and market overview** — `[screenshot placeholder]`
-2. **Validation results and problem rows** — `[screenshot placeholder]`
-3. **Asset performance table** — `[screenshot placeholder]`
-4. **Price, cumulative, drawdown, and correlation charts** — `[screenshot placeholder]`
-5. **Portfolio weights, performance, and risk charts** — `[screenshot placeholder]`
-6. **CSV and Excel download section** — `[screenshot placeholder]`
+1. **Data upload and market overview**
+
+   ![Market data overview and financial data preview](screenshots_to_add/Screenshot%202026-12-04%20183918.png)
+
+2. **Validation results and problem rows**
+
+   ![Financial data validation results](screenshots_to_add/Screenshot%202026-12-04%20184240.png)
+
+3. **Asset performance table**
+
+   ![Asset performance comparison](screenshots_to_add/Screenshot%202026-12-04%20184401.png)
+
+4. **Price, cumulative, drawdown, and correlation charts**
+
+   ![Closing price chart](screenshots_to_add/Screenshot%202026-12-04%20184437.png)
+
+5. **Portfolio weights, performance, and risk charts**
+
+   ![Portfolio weights and performance](screenshots_to_add/Screenshot%202026-12-04%20184517.png)
+
+6. **CSV and Excel download section**
+
+   ![Export and report downloads](screenshots_to_add/Screenshot%202026-12-04%20184644.png)
 
 ## Project architecture
 
@@ -74,6 +91,7 @@ financial-analytics/
 ├── data/
 ├── docs/
 │   └── ARCHITECTURE.md
+├── screenshots_to_add/
 ├── src/
 │   └── financial_analytics/
 │       ├── __init__.py
